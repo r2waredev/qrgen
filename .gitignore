@@ -6,7 +6,8 @@ dist/
 wheels/
 *.egg-info
 .DS_Store
-qrcode.png
+*.png
+!favicon-only.png
 
 # Virtual environments
 .venv
